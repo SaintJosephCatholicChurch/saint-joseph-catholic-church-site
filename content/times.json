@@ -1,6 +1,212 @@
 {
   "times": [
     {
+      "id": "10f1f7ee-6df4-4ddc-98b0-951ec8ba77f5",
+      "name": "Advent Parish Mission",
+      "sections": [
+        {
+          "id": "14a6e959-81a7-42f4-99f6-b86ed1e991ad",
+          "name": "Advent Parish Mission Talks with Fr. Ben Cameron, CPM",
+          "days": [
+            {
+              "id": "a7c8e850-5804-422f-9f1d-cc54c81722b9",
+              "day": "Sunday, Dec. 6th",
+              "times": [
+                {
+                  "id": "b7bdd3d5-515a-4c5c-b9d5-2771d1adb408",
+                  "time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "164644b6-a393-4f98-8073-a6d66ad6d550",
+              "day": "Monday, Dec. 7th",
+              "times": [
+                {
+                  "id": "dc0da762-f2cb-4872-a4b1-7382d4989955",
+                  "time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "30d77055-3763-4c41-aed1-4ab4d82b1033",
+              "day": "Tuesday, Dec. 8th",
+              "times": [
+                {
+                  "id": "c133caa6-0d3b-4e9b-acca-a7ae7cfcba9b",
+                  "time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "01d39738-2ae1-4535-8f0a-d7727f163be7",
+              "day": "Wednesday, Dec. 9th",
+              "times": [
+                {
+                  "id": "37bcab97-93de-4b88-811b-7f1a5d77ac8c",
+                  "time": "7:00 PM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a6498718-3f74-432c-9dbc-0da6201edf8b",
+          "name": "Advent Mission Confessions",
+          "days": [
+            {
+              "id": "8e20c866-8fec-4162-bf8e-85b472844137",
+              "day": "Sunday, Dec. 6th",
+              "times": [
+                {
+                  "id": "f4d7c0c3-7677-4cb2-8886-31351cef9329",
+                  "time": "6:00 PM",
+                  "end_time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "ba99761d-e864-4b0e-8439-409b22cfb2c6",
+              "day": "Monday, Dec. 7th",
+              "times": [
+                {
+                  "id": "18a9d095-c0cd-430d-abce-11428f2c299e",
+                  "time": "6:00 PM",
+                  "end_time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "08b4a262-3fa9-4124-9bcd-f37d0fd0cd5c",
+              "day": "Tuesday, Dec. 8th",
+              "times": [
+                {
+                  "id": "4b9781e8-e06b-4a18-b348-9a900b0b38cc",
+                  "time": "6:00 PM",
+                  "end_time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "bfbc28be-1c09-4960-b620-c88759131c27",
+              "day": "Wednesday, Dec. 9th",
+              "times": [
+                {
+                  "id": "89d1b4b5-de29-4a62-b84b-56efab825cc5",
+                  "time": "6:00 PM",
+                  "end_time": "7:00 PM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "df253b1f-96cc-4b8d-93e1-32f144c27ff6",
+          "name": "Forty Hours Devotion during Advent Parish Mission",
+          "days": [
+            {
+              "id": "6da4ed94-22df-459c-a7ff-83c25d40df7d",
+              "day": "Start of Forty Hours Devotion - Monday, Dec. 7th (Mass)",
+              "times": [
+                {
+                  "id": "15d798e3-345a-4bb9-9176-5a4967aef392",
+                  "time": "7:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "6905fc94-dafb-429b-b025-61f5c1894269",
+              "day": "End of Forty Hours Devotion - Wednesday, Dec. 9th (Mass)",
+              "times": [
+                {
+                  "id": "763aa693-b7a9-4117-80c5-2d50fec39f80",
+                  "time": "7:00 PM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
+      "name": "Holy Day (Dec. 8, 2026)",
+      "sections": [
+        {
+          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
+          "name": "Monday, Dec. 7th",
+          "days": [
+            {
+              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
+              "day": "Vigil Mass",
+              "times": [
+                {
+                  "id": "fb1d260c-9729-4495-bde8-f925096e3bf7",
+                  "time": "7:00 PM",
+                  "notes": []
+                },
+                {
+                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
+                  "notes": [
+                    {
+                      "id": "80da22d3-7324-40c7-8250-4624739d87dd",
+                      "note": "Homily part of our Advent Mission Series"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
+          "name": "Tuesday, Dec. 8th",
+          "days": [
+            {
+              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
+                  "time": "7:00 AM"
+                }
+              ]
+            },
+            {
+              "id": "63683fb3-bc90-4681-8203-dfd6538dab3f",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "993efafe-54e9-40d4-8f4a-2cf1deb1a8ff",
+                  "time": "12:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "f85b66c4-3964-48ce-aaf5-402aac0e6b0e",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "75ec5d66-b472-4b49-aa35-371ef4f163d5",
+                  "time": "7:00 PM",
+                  "notes": []
+                },
+                {
+                  "id": "4e52117b-b05e-44c1-b0a8-6245dc59590d",
+                  "notes": [
+                    {
+                      "id": "3d1bead0-9467-4a9c-9225-7d128749e4b1",
+                      "note": "Homily part of our Advent Mission Series"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Mass Times",
       "is_mass": true,
       "sections": [
@@ -279,28 +485,6 @@
       "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
     },
     {
-      "id": "5b69bf09-8aae-4706-a386-c7e790abb87d",
-      "name": "Thanksgiving Day Mass",
-      "sections": [
-        {
-          "id": "4fd93b27-79ee-477d-9a22-92a139914108",
-          "name": "Thanksgiving Day - November 26, 2026",
-          "days": [
-            {
-              "id": "c2e8b587-e117-4fb8-b24b-6ca55901c128",
-              "day": "Thanksgiving Day Mass",
-              "times": [
-                {
-                  "id": "0cc7d24f-79cf-48c2-9146-92313a52fc42",
-                  "time": "9:00 AM"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Parish Office Hours",
       "sections": [
         {
@@ -565,94 +749,6 @@
         }
       ],
       "id": "767c2690-cb03-47a3-ba8a-b4168f3dc086"
-    },
-    {
-      "id": "10f1f7ee-6df4-4ddc-98b0-951ec8ba77f5",
-      "name": "Advent Parish Mission",
-      "sections": [
-        {
-          "id": "14a6e959-81a7-42f4-99f6-b86ed1e991ad",
-          "name": "Advent Parish Mission Talks with Fr. Ben Cameron, CPM",
-          "days": [
-            {
-              "id": "a7c8e850-5804-422f-9f1d-cc54c81722b9",
-              "day": "Sunday, Dec. 6th",
-              "times": [
-                {
-                  "id": "b7bdd3d5-515a-4c5c-b9d5-2771d1adb408",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "164644b6-a393-4f98-8073-a6d66ad6d550",
-              "day": "Monday, Dec. 7th",
-              "times": [
-                {
-                  "id": "dc0da762-f2cb-4872-a4b1-7382d4989955",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "30d77055-3763-4c41-aed1-4ab4d82b1033",
-              "day": "Tuesday, Dec. 8th",
-              "times": [
-                {
-                  "id": "c133caa6-0d3b-4e9b-acca-a7ae7cfcba9b",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "01d39738-2ae1-4535-8f0a-d7727f163be7",
-              "day": "Wednesday, Dec. 9th",
-              "times": [
-                {
-                  "id": "37bcab97-93de-4b88-811b-7f1a5d77ac8c",
-                  "time": "7:00 PM"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "df253b1f-96cc-4b8d-93e1-32f144c27ff6",
-          "name": "Forty Hours Devotion during Advent Parish Mission",
-          "days": [
-            {
-              "id": "6da4ed94-22df-459c-a7ff-83c25d40df7d",
-              "day": "Start of Forty Hours Devotion - Monday, Dec. 7th (Mass)",
-              "times": [
-                {
-                  "id": "15d798e3-345a-4bb9-9176-5a4967aef392",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "6905fc94-dafb-429b-b025-61f5c1894269",
-              "day": "End of Forty Hours Devotion - Wednesday, Dec. 9th (Mass)",
-              "times": [
-                {
-                  "id": "763aa693-b7a9-4117-80c5-2d50fec39f80",
-                  "time": "7:00 PM"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
-      "name": "Holy Day (Dec. 8, 2026)",
-      "sections": [
-        {
-          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
-          "name": "TBA"
-        }
-      ]
     }
   ]
 }

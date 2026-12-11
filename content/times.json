@@ -1,136 +1,105 @@
 {
   "times": [
     {
-      "id": "10f1f7ee-6df4-4ddc-98b0-951ec8ba77f5",
-      "name": "Advent Parish Mission",
+      "name": "Mass Times",
+      "is_mass": true,
       "sections": [
         {
-          "id": "14a6e959-81a7-42f4-99f6-b86ed1e991ad",
-          "name": "Advent Parish Mission Talks with Fr. Ben Cameron, CPM",
+          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
+          "name": "Thursday, December 24 (Christmas Eve)",
           "days": [
             {
-              "id": "a7c8e850-5804-422f-9f1d-cc54c81722b9",
-              "day": "Sunday, Dec. 6th",
+              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
+              "day": "Vigil Mass",
               "times": [
                 {
-                  "id": "b7bdd3d5-515a-4c5c-b9d5-2771d1adb408",
-                  "time": "7:00 PM"
+                  "id": "fb1d260c-9729-4495-bde8-f925096e3bf7",
+                  "time": "4:00 PM",
+                  "notes": []
+                },
+                {
+                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
+                  "notes": [
+                    {
+                      "id": "80da22d3-7324-40c7-8250-4624739d87dd",
+                      "note": "Blessing of Nativity Scene; Children's Choir"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "164644b6-a393-4f98-8073-a6d66ad6d550",
-              "day": "Monday, Dec. 7th",
+              "id": "6a5eb6fc-122a-4136-bad7-7c09b87174c8",
+              "day": "Vigil Mass",
               "times": [
                 {
-                  "id": "dc0da762-f2cb-4872-a4b1-7382d4989955",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "30d77055-3763-4c41-aed1-4ab4d82b1033",
-              "day": "Tuesday, Dec. 8th",
-              "times": [
+                  "id": "19241ddf-9e09-4336-acac-0d6aa327e770",
+                  "time": "6:30 PM"
+                },
                 {
-                  "id": "c133caa6-0d3b-4e9b-acca-a7ae7cfcba9b",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "01d39738-2ae1-4535-8f0a-d7727f163be7",
-              "day": "Wednesday, Dec. 9th",
-              "times": [
-                {
-                  "id": "37bcab97-93de-4b88-811b-7f1a5d77ac8c",
-                  "time": "7:00 PM"
+                  "id": "6f33adc6-6650-42cf-8d13-4892f99c1e58",
+                  "notes": [
+                    {
+                      "id": "2732af86-0465-4503-9530-2d9a67bc148c",
+                      "note": "Christmas Carol Sing-A-Long starts at 6:00 PM; Adult Choir"
+                    }
+                  ]
                 }
               ]
             }
           ]
         },
         {
-          "id": "a6498718-3f74-432c-9dbc-0da6201edf8b",
-          "name": "Advent Mission Confessions",
+          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
+          "name": "Friday, December 25 (Christmas Day)",
           "days": [
             {
-              "id": "8e20c866-8fec-4162-bf8e-85b472844137",
-              "day": "Sunday, Dec. 6th",
+              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
+              "day": "Mass",
               "times": [
                 {
-                  "id": "f4d7c0c3-7677-4cb2-8886-31351cef9329",
-                  "time": "6:00 PM",
-                  "end_time": "7:00 PM"
+                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
+                  "time": "12:00 AM",
+                  "mass_orientation": "ad_orientem"
+                },
+                {
+                  "id": "2f2ef60e-8d25-4473-8a13-c42b752f5227",
+                  "notes": [
+                    {
+                      "id": "cd7b5050-5bb2-4f06-8f13-f056032b0f94",
+                      "note": "Mass by candlelight"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "ba99761d-e864-4b0e-8439-409b22cfb2c6",
-              "day": "Monday, Dec. 7th",
+              "id": "63683fb3-bc90-4681-8203-dfd6538dab3f",
+              "day": "Mass",
               "times": [
                 {
-                  "id": "18a9d095-c0cd-430d-abce-11428f2c299e",
-                  "time": "6:00 PM",
-                  "end_time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "08b4a262-3fa9-4124-9bcd-f37d0fd0cd5c",
-              "day": "Tuesday, Dec. 8th",
-              "times": [
+                  "id": "993efafe-54e9-40d4-8f4a-2cf1deb1a8ff",
+                  "time": "9:00 AM"
+                },
                 {
-                  "id": "4b9781e8-e06b-4a18-b348-9a900b0b38cc",
-                  "time": "6:00 PM",
-                  "end_time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "bfbc28be-1c09-4960-b620-c88759131c27",
-              "day": "Wednesday, Dec. 9th",
-              "times": [
-                {
-                  "id": "89d1b4b5-de29-4a62-b84b-56efab825cc5",
-                  "time": "6:00 PM",
-                  "end_time": "7:00 PM"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "df253b1f-96cc-4b8d-93e1-32f144c27ff6",
-          "name": "Forty Hours Devotion during Advent Parish Mission",
-          "days": [
-            {
-              "id": "6da4ed94-22df-459c-a7ff-83c25d40df7d",
-              "day": "Start of Forty Hours Devotion - Monday, Dec. 7th (Mass)",
-              "times": [
-                {
-                  "id": "15d798e3-345a-4bb9-9176-5a4967aef392",
-                  "time": "7:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "6905fc94-dafb-429b-b025-61f5c1894269",
-              "day": "End of Forty Hours Devotion - Wednesday, Dec. 9th (Mass)",
-              "times": [
-                {
-                  "id": "763aa693-b7a9-4117-80c5-2d50fec39f80",
-                  "time": "7:00 PM"
+                  "id": "4338e49f-d5d7-4eb3-836c-d1fd4f4fab46",
+                  "notes": [
+                    {
+                      "id": "10eca979-2223-4794-98a8-146ea10c2a1f",
+                      "note": "Christmas Brunch in Parish Social Hall after Mass"
+                    }
+                  ]
                 }
               ]
             }
           ]
         }
-      ]
+      ],
+      "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
     },
     {
       "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
-      "name": "Holy Day (Dec. 8, 2026)",
+      "name": "Christmas Mass Times",
       "sections": [
         {
           "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
@@ -205,284 +174,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Mass Times",
-      "is_mass": true,
-      "sections": [
-        {
-          "name": "Sunday Mass",
-          "days": [
-            {
-              "day": "Saturday",
-              "times": [
-                {
-                  "end_time": "",
-                  "time": "5:00 PM",
-                  "mass_orientation": "versus_populum",
-                  "id": "b8168f22-98d5-48fd-8b2f-6bc6b830b499"
-                },
-                {
-                  "id": "670a625f-84ff-4903-a581-522e79c6adb3",
-                  "notes": [
-                    {
-                      "id": "6ef9437d-9aa0-4f65-a691-8ac82ce5ebbd",
-                      "note": "Rosary at 4:35 PM"
-                    }
-                  ]
-                }
-              ],
-              "id": "25705afe-5200-495d-820b-8bdf8aa91e09"
-            },
-            {
-              "day": "Sunday",
-              "times": [
-                {
-                  "time": "7:30 AM",
-                  "mass_orientation": "versus_populum",
-                  "end_time": "",
-                  "id": "de1c02c1-c4de-4d9e-8e40-34360a5398f4"
-                },
-                {
-                  "id": "58f366d8-ef45-4a62-ad55-f0c7269e9342",
-                  "notes": [
-                    {
-                      "id": "e7093bc9-fe4f-4f65-bbf7-e49636ec34fb",
-                      "note": "Rosary at 7:10 AM"
-                    }
-                  ]
-                },
-                {
-                  "time": "10:00 AM",
-                  "mass_orientation": "ad_orientem",
-                  "end_time": "",
-                  "id": "b8a9f03e-1277-4480-965c-792f63da6b14"
-                },
-                {
-                  "id": "300042de-d8a6-49b3-9f88-6f994afca3b1",
-                  "notes": [
-                    {
-                      "id": "f95d9118-28bb-4171-85b0-41464928532a",
-                      "note": "Rosary at 9:40 AM"
-                    }
-                  ]
-                },
-                {
-                  "id": "dca0125e-1ccd-420c-9827-fe5072eaeeb7",
-                  "notes": [
-                    {
-                      "id": "412daf52-79b4-4abb-9318-1f0c4e76716b",
-                      "note": "Note: Incense may be used at the 10 AM Mass"
-                    }
-                  ]
-                }
-              ],
-              "id": "0ccf4552-f32b-4b3a-84cf-acc120c3182f"
-            }
-          ],
-          "id": "60059095-5988-44fb-b73e-47cf9be36999"
-        },
-        {
-          "name": "Weekday Mass",
-          "days": [
-            {
-              "day": "Monday",
-              "times": [
-                {
-                  "id": "53d417c3-5788-43a5-b2e5-8e133333da29",
-                  "notes": [
-                    {
-                      "id": "d5433ba6-104d-4abd-ac49-8555a4540375",
-                      "note": "No Public Mass"
-                    }
-                  ]
-                }
-              ],
-              "id": "72ea0383-b76d-42a1-8aa4-7c4d6ac88123"
-            },
-            {
-              "day": "Tuesday",
-              "times": [
-                {
-                  "time": "8:00 AM",
-                  "id": "42ae1116-87eb-4299-868f-a53975ff440c",
-                  "mass_orientation": "versus_populum"
-                },
-                {
-                  "notes": [
-                    {
-                      "note": "Adoration from 7:00-8:00 AM",
-                      "id": "1b8b52c8-43d8-470a-9913-ce9b9f35c300"
-                    },
-                    {
-                      "note": "Confession from 8:30-9:00 AM",
-                      "id": "0e8e8ee9-ef84-475f-b206-a39188dbe6ba"
-                    }
-                  ],
-                  "id": "7570bc61-12f2-4352-9217-0d9ff4109dd5"
-                }
-              ],
-              "id": "10f1dbd5-185f-41ba-8507-3ba1d966c382"
-            },
-            {
-              "day": "Wednesday",
-              "times": [
-                {
-                  "time": "7:00 PM",
-                  "end_time": "",
-                  "id": "1178e3c4-1157-4676-b7d2-e55377a2dbfe",
-                  "mass_orientation": "versus_populum"
-                },
-                {
-                  "notes": [
-                    {
-                      "note": "Adoration and Confession from 6:00-6:45 PM",
-                      "id": "785e4882-d7d0-4579-9c77-d49310f18884"
-                    }
-                  ],
-                  "id": "65a42201-52f6-4baa-b36a-18c37f1ff6db"
-                }
-              ],
-              "id": "0c3df9c5-a93e-4b8a-ac6b-1029788d311b"
-            },
-            {
-              "day": "Thursday",
-              "times": [
-                {
-                  "time": "8:00 AM",
-                  "end_time": "",
-                  "id": "c15a42b6-df7f-4182-83c3-73ecc7afa6c7",
-                  "mass_orientation": "versus_populum"
-                }
-              ],
-              "id": "e4dac0ed-2694-4f3e-b203-9fd652bf0570"
-            },
-            {
-              "day": "Friday",
-              "times": [
-                {
-                  "time": "8:30 AM",
-                  "end_time": "",
-                  "id": "08e04d04-53e4-4f2b-8733-625ab18f4cf2",
-                  "mass_orientation": "ad_orientem"
-                }
-              ],
-              "id": "3ac7fa94-de8f-42f0-a2b9-acd8ed080bdd"
-            },
-            {
-              "day": "Saturday",
-              "times": [
-                {
-                  "time": "8:00 AM",
-                  "end_time": "",
-                  "id": "95518a16-b6e6-46e8-ad0b-1221309d268b",
-                  "mass_orientation": "versus_populum"
-                },
-                {
-                  "notes": [
-                    {
-                      "note": "Confession from 8:30 - 9:00 AM",
-                      "id": "3b9c6ba5-ccac-45d8-814a-4455f783a9a0"
-                    }
-                  ],
-                  "id": "d09da0fe-9d62-4903-a85c-4d1d96bf5e46"
-                }
-              ],
-              "id": "de1b2401-9326-4916-953e-7888bc4a6626"
-            }
-          ],
-          "id": "532b22a5-f5b1-4e35-951a-faba3830ac10"
-        },
-        {
-          "id": "23b0439c-d76c-440c-88df-86578917070d",
-          "name": "Retirement Community Mass*",
-          "days": [
-            {
-              "id": "bf8ed694-9e95-4dbe-b5a7-54ea0789a2d8",
-              "day": "River Terrace Retirement Community",
-              "times": [
-                {
-                  "id": "365fb27e-33bc-4ec5-809c-42bcdb3b5b54",
-                  "time": "10:30 AM",
-                  "mass_orientation": "versus_populum",
-                  "notes": []
-                },
-                {
-                  "id": "d22005d2-e9ca-46bc-aeb5-b5ece324ff54",
-                  "notes": [
-                    {
-                      "id": "5e2ced65-fe55-4071-93ff-e64ee43cb395",
-                      "note": "2nd and 4th Thursdays"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "24d0c382-4f66-4d8c-8c36-66af488ce720",
-              "day": "Christian Care Retirement Community",
-              "times": [
-                {
-                  "id": "a9751b8f-7bbe-4933-b91a-b8eba854df3e",
-                  "time": "10:30 AM",
-                  "mass_orientation": "versus_populum",
-                  "notes": []
-                },
-                {
-                  "id": "564a5322-c68e-4c6b-9e59-63078129b5bc",
-                  "notes": [
-                    {
-                      "id": "7f3097f7-e1b0-4229-839f-abfa23509a05",
-                      "note": "3rd Thursdays"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "b003f347-4ee2-49d4-b7c6-25d930d93c62",
-              "day": "Heritage Pointe of Warren",
-              "times": [
-                {
-                  "id": "507cede0-022a-42b0-ba53-d2ed5bb2c200",
-                  "time": "1:00 PM",
-                  "mass_orientation": "versus_populum",
-                  "notes": []
-                },
-                {
-                  "id": "9b0e240a-ce6e-46a4-b1cb-e283078e4473",
-                  "notes": [
-                    {
-                      "id": "1c495d4b-3e88-4202-b834-0d0d153c7255",
-                      "note": "Every Sunday"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "edbd3d56-9342-4052-a9f1-ac0b99ab357c",
-              "day": "",
-              "times": [
-                {
-                  "id": "dbec6432-3c79-4570-bb7d-8dee2aa03a60",
-                  "notes": [
-                    {
-                      "id": "42211cbe-6c1a-4f7f-b205-ef10e5320d58",
-                      "note": "*Masses are offered for members of our local retirement communities several times a month. Parishioners are welcome and invited to join in these Masses."
-                    },
-                    {
-                      "id": "dd5a0c05-0737-4674-9d83-c502eff170d1",
-                      "note": "Note: Weekday Mass times at our retirement communities are subject to change. Please check the Parish Schedule in the Bulletin for up-to-date information."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
     },
     {
       "name": "Parish Office Hours",

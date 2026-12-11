@@ -1,7 +1,158 @@
 {
   "times": [
     {
+      "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
       "name": "Mass Times",
+      "sections": [
+        {
+          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
+          "name": "Mondays",
+          "days": [
+            {
+              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
+              "day": "No Public Mass",
+              "times": [
+                {
+                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
+                  "notes": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
+          "name": "Tuesdays",
+          "days": [
+            {
+              "id": "3a741e50-050a-4a6a-8d81-4176e1bc796b",
+              "day": "Adoration",
+              "times": [
+                {
+                  "id": "e6445a4c-7497-49b7-8758-77359590b2f7",
+                  "time": "7:00 AM",
+                  "end_time": "8:00 AM",
+                  "mass_orientation": ""
+                }
+              ]
+            },
+            {
+              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
+                  "time": "8:00 AM"
+                }
+              ]
+            },
+            {
+              "id": "d988b037-cb17-402b-bcb3-c605d1af5b83",
+              "day": "Confession",
+              "times": [
+                {
+                  "id": "8de53451-fcb8-49ed-b3ab-5c8ee5a5287a",
+                  "time": "8:30 AM",
+                  "end_time": "9:00 AM",
+                  "mass_orientation": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d7e4addf-7a2f-42ee-ad46-78ed22ae98b1",
+          "name": "Wednesdays",
+          "days": [
+            {
+              "id": "eb39202b-a8a0-47bf-a3aa-2044aeafbc7d",
+              "day": "Adoration & Confession",
+              "times": [
+                {
+                  "id": "779e36f1-e97f-4b9e-bed9-540bb399571a",
+                  "time": "6:00 PM",
+                  "end_time": "6:45 PM",
+                  "mass_orientation": ""
+                }
+              ]
+            },
+            {
+              "id": "48340949-9600-4520-88f5-eb2f41a75c29",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "a064887a-e868-482e-bbfb-c08049c61309",
+                  "time": "7:00 PM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "74e7ff4a-1788-43ae-8f82-d7a4e7bff0d9",
+          "name": "Thursdays",
+          "days": [
+            {
+              "id": "59c81692-b01c-4c12-a037-cc46eb9e622a",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "e39b6e05-617f-4459-a60e-dd7cf36bbe2f",
+                  "time": "8:00 AM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "949e4d4d-64ef-4fd1-9a59-5301475aef48",
+          "name": "Fridays",
+          "days": [
+            {
+              "id": "eeedf78d-7fc8-48e4-bc49-7207ae18d717",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "18502a81-6921-4096-b929-27d788791ea1",
+                  "time": "8:30 AM",
+                  "mass_orientation": "ad_orientem"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1af27ac6-ce32-4ff9-81e8-0a68eaa83110",
+          "name": "Saturdays",
+          "days": [
+            {
+              "id": "76f967ff-f6a1-4591-a329-de3f2616d075",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "1302c4d9-c3a4-492d-8599-a6c765d7030b",
+                  "time": "8:00 AM"
+                }
+              ]
+            },
+            {
+              "id": "def60d5f-5916-4206-bd74-17f13c9b41a0",
+              "day": "Confession",
+              "times": [
+                {
+                  "id": "653cd61e-e3cd-4fc2-9daa-cbed82846e9d",
+                  "time": "8:30 AM",
+                  "end_time": "9:00 AM"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "is_mass": true
+    },
+    {
+      "name": "Christmas Mass Times",
       "is_mass": true,
       "sections": [
         {
@@ -96,84 +247,6 @@
         }
       ],
       "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
-    },
-    {
-      "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
-      "name": "Christmas Mass Times",
-      "sections": [
-        {
-          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
-          "name": "Monday, Dec. 7th",
-          "days": [
-            {
-              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
-              "day": "Vigil Mass",
-              "times": [
-                {
-                  "id": "fb1d260c-9729-4495-bde8-f925096e3bf7",
-                  "time": "7:00 PM",
-                  "notes": []
-                },
-                {
-                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
-                  "notes": [
-                    {
-                      "id": "80da22d3-7324-40c7-8250-4624739d87dd",
-                      "note": "Homily part of our Advent Mission Series"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
-          "name": "Tuesday, Dec. 8th",
-          "days": [
-            {
-              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
-                  "time": "7:00 AM"
-                }
-              ]
-            },
-            {
-              "id": "63683fb3-bc90-4681-8203-dfd6538dab3f",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "993efafe-54e9-40d4-8f4a-2cf1deb1a8ff",
-                  "time": "12:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "f85b66c4-3964-48ce-aaf5-402aac0e6b0e",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "75ec5d66-b472-4b49-aa35-371ef4f163d5",
-                  "time": "7:00 PM",
-                  "notes": []
-                },
-                {
-                  "id": "4e52117b-b05e-44c1-b0a8-6245dc59590d",
-                  "notes": [
-                    {
-                      "id": "3d1bead0-9467-4a9c-9225-7d128749e4b1",
-                      "note": "Homily part of our Advent Mission Series"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
     },
     {
       "name": "Parish Office Hours",

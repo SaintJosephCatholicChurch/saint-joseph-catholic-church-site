@@ -6,115 +6,39 @@
       "sections": [
         {
           "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
-          "name": "Mondays",
+          "name": "Weekend Mass Times",
           "days": [
             {
               "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
-              "day": "No Public Mass",
+              "day": "Saturday",
               "times": [
                 {
                   "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
-                  "notes": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
-          "name": "Tuesdays",
-          "days": [
-            {
-              "id": "3a741e50-050a-4a6a-8d81-4176e1bc796b",
-              "day": "Adoration",
-              "times": [
+                  "notes": [],
+                  "time": "5:00 PM"
+                },
                 {
-                  "id": "e6445a4c-7497-49b7-8758-77359590b2f7",
-                  "time": "7:00 AM",
-                  "end_time": "8:00 AM",
-                  "mass_orientation": ""
+                  "id": "2c04f520-3553-4d23-a9dc-a0ff399b9373",
+                  "notes": [
+                    {
+                      "id": "4f17e463-8572-4072-be6f-fb6c723ab0b3",
+                      "note": "Confessions from 4:00-4:45 PM"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
-              "day": "Mass",
+              "id": "c99841f7-a194-4ca7-b45a-9cb11fa65eeb",
+              "day": "Sunday",
               "times": [
                 {
-                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
-                  "time": "8:00 AM"
-                }
-              ]
-            },
-            {
-              "id": "d988b037-cb17-402b-bcb3-c605d1af5b83",
-              "day": "Confession",
-              "times": [
+                  "id": "04a1051b-3dbf-422e-9510-dbdbdee416ca",
+                  "time": "7:30 AM"
+                },
                 {
-                  "id": "8de53451-fcb8-49ed-b3ab-5c8ee5a5287a",
-                  "time": "8:30 AM",
-                  "end_time": "9:00 AM",
-                  "mass_orientation": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "d7e4addf-7a2f-42ee-ad46-78ed22ae98b1",
-          "name": "Wednesdays",
-          "days": [
-            {
-              "id": "eb39202b-a8a0-47bf-a3aa-2044aeafbc7d",
-              "day": "Adoration & Confession",
-              "times": [
-                {
-                  "id": "779e36f1-e97f-4b9e-bed9-540bb399571a",
-                  "time": "6:00 PM",
-                  "end_time": "6:45 PM",
-                  "mass_orientation": ""
-                }
-              ]
-            },
-            {
-              "id": "48340949-9600-4520-88f5-eb2f41a75c29",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "a064887a-e868-482e-bbfb-c08049c61309",
-                  "time": "7:00 PM"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "74e7ff4a-1788-43ae-8f82-d7a4e7bff0d9",
-          "name": "Thursdays",
-          "days": [
-            {
-              "id": "59c81692-b01c-4c12-a037-cc46eb9e622a",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "e39b6e05-617f-4459-a60e-dd7cf36bbe2f",
-                  "time": "8:00 AM"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "949e4d4d-64ef-4fd1-9a59-5301475aef48",
-          "name": "Fridays",
-          "days": [
-            {
-              "id": "eeedf78d-7fc8-48e4-bc49-7207ae18d717",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "18502a81-6921-4096-b929-27d788791ea1",
-                  "time": "8:30 AM",
+                  "id": "01dc0e58-8cf6-4bd8-bfda-a6e05cb4aa86",
+                  "time": "10:00 AM",
                   "mass_orientation": "ad_orientem"
                 }
               ]
@@ -122,27 +46,108 @@
           ]
         },
         {
-          "id": "1af27ac6-ce32-4ff9-81e8-0a68eaa83110",
-          "name": "Saturdays",
+          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
+          "name": "Weekday Mass Times",
           "days": [
             {
-              "id": "76f967ff-f6a1-4591-a329-de3f2616d075",
-              "day": "Mass",
+              "id": "3a741e50-050a-4a6a-8d81-4176e1bc796b",
+              "day": "Monday",
               "times": [
                 {
-                  "id": "1302c4d9-c3a4-492d-8599-a6c765d7030b",
+                  "id": "e6445a4c-7497-49b7-8758-77359590b2f7",
+                  "time": "",
+                  "end_time": "",
+                  "mass_orientation": "",
+                  "notes": [
+                    {
+                      "id": "51f35c72-1116-47f0-b3d5-0baaac3888f9",
+                      "note": "No Public Mass"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
+              "day": "Tuesday",
+              "times": [
+                {
+                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
+                  "time": "8:00 AM"
+                },
+                {
+                  "id": "a94be9d0-c5e4-44c6-9067-c838c204f10e",
+                  "notes": [
+                    {
+                      "id": "0723c7ac-d977-4592-a5a8-25f192cf2d3a",
+                      "note": "Adoration from 7:00-8:00 AM"
+                    },
+                    {
+                      "id": "1991f455-42d7-4736-b354-4f0f731e047a",
+                      "note": "Confession from 8:30-9:00 AM"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d988b037-cb17-402b-bcb3-c605d1af5b83",
+              "day": "Wednesday",
+              "times": [
+                {
+                  "id": "8de53451-fcb8-49ed-b3ab-5c8ee5a5287a",
+                  "time": "7:00 PM",
+                  "end_time": "",
+                  "mass_orientation": "versus_populum"
+                },
+                {
+                  "id": "b775d54a-6d79-40cd-bf71-7705e3968a7d",
+                  "notes": [
+                    {
+                      "id": "562c4940-04cc-4f89-b877-7aeb14f52009",
+                      "note": "Adoration & Confession from 6:00-6:45 PM"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "5388aa7f-50d8-4b5c-aec1-9236156d40eb",
+              "day": "Thursday",
+              "times": [
+                {
+                  "id": "4f949a7d-0a87-482f-9a48-4ea3c909dad0",
                   "time": "8:00 AM"
                 }
               ]
             },
             {
-              "id": "def60d5f-5916-4206-bd74-17f13c9b41a0",
-              "day": "Confession",
+              "id": "64d5c951-2b52-49ab-92bc-5fb9be31b6df",
+              "day": "Friday",
               "times": [
                 {
-                  "id": "653cd61e-e3cd-4fc2-9daa-cbed82846e9d",
+                  "id": "e2749691-9220-4892-953f-6608f830dda7",
                   "time": "8:30 AM",
-                  "end_time": "9:00 AM"
+                  "mass_orientation": "ad_orientem"
+                }
+              ]
+            },
+            {
+              "id": "d954fd8e-e2a0-4dde-ab83-d3b32f6c36c2",
+              "day": "Saturday",
+              "times": [
+                {
+                  "id": "65ed7a4a-3adb-4d2c-ac18-3e517d221580",
+                  "time": "8:00 AM"
+                },
+                {
+                  "id": "bcb0723c-a181-4fcb-8954-1f6fae18baa3",
+                  "notes": [
+                    {
+                      "id": "33fa09a2-fb05-4fff-ad31-b2979a6680f3",
+                      "note": "Confession from 8:30-9:00 AM"
+                    }
+                  ]
                 }
               ]
             }

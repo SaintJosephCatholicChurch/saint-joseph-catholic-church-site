@@ -1,6 +1,134 @@
 {
   "times": [
     {
+      "name": "Christmas Mass Times",
+      "is_mass": true,
+      "sections": [
+        {
+          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
+          "name": "Thursday, December 24 (Christmas Eve)",
+          "days": [
+            {
+              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
+              "day": "Vigil Mass",
+              "times": [
+                {
+                  "id": "fb1d260c-9729-4495-bde8-f925096e3bf7",
+                  "time": "4:00 PM",
+                  "notes": []
+                },
+                {
+                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
+                  "notes": [
+                    {
+                      "id": "80da22d3-7324-40c7-8250-4624739d87dd",
+                      "note": "Blessing of Nativity Scene; Children's Choir"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "6a5eb6fc-122a-4136-bad7-7c09b87174c8",
+              "day": "Vigil Mass",
+              "times": [
+                {
+                  "id": "19241ddf-9e09-4336-acac-0d6aa327e770",
+                  "time": "6:30 PM"
+                },
+                {
+                  "id": "6f33adc6-6650-42cf-8d13-4892f99c1e58",
+                  "notes": [
+                    {
+                      "id": "2732af86-0465-4503-9530-2d9a67bc148c",
+                      "note": "Christmas Carol Sing-A-Long starts at 6:00 PM; Adult Choir"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
+          "name": "Friday, December 25 (Christmas Day)",
+          "days": [
+            {
+              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
+                  "time": "12:00 AM",
+                  "mass_orientation": "ad_orientem"
+                },
+                {
+                  "id": "2f2ef60e-8d25-4473-8a13-c42b752f5227",
+                  "notes": [
+                    {
+                      "id": "cd7b5050-5bb2-4f06-8f13-f056032b0f94",
+                      "note": "Mass by candlelight"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "63683fb3-bc90-4681-8203-dfd6538dab3f",
+              "day": "Mass",
+              "times": [
+                {
+                  "id": "993efafe-54e9-40d4-8f4a-2cf1deb1a8ff",
+                  "time": "9:00 AM"
+                },
+                {
+                  "id": "4338e49f-d5d7-4eb3-836c-d1fd4f4fab46",
+                  "notes": [
+                    {
+                      "id": "10eca979-2223-4794-98a8-146ea10c2a1f",
+                      "note": "Christmas Brunch in Parish Social Hall after Mass"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e909cbab-f4a3-44b9-9c09-fdbe9a8a56c8",
+          "name": "Solemnity of Mary, Mother of God - Holy Day of Obligation",
+          "days": [
+            {
+              "id": "f2826cfa-7fa3-4b44-8de5-2923ed18e93e",
+              "day": "Thursday, Dec. 31st - Vigil Mass",
+              "times": [
+                {
+                  "id": "cb648b1e-1b9e-4d85-9af9-f0e3f2a15d45",
+                  "time": "5:00 PM"
+                }
+              ]
+            },
+            {
+              "id": "ce378d42-8861-4911-b706-aaa904501dd8",
+              "day": "Friday, Jan. 1st - Mass",
+              "times": [
+                {
+                  "id": "b332d4a1-9a3c-4f9b-8195-3bf3a1a91b67",
+                  "time": "7:30 AM"
+                },
+                {
+                  "id": "dd464f99-9c6e-463b-9157-262a7295bdee",
+                  "time": "10:00 AM",
+                  "mass_orientation": "ad_orientem"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
+    },
+    {
       "id": "3a6700d4-210d-4388-b216-0eaf979c375b",
       "name": "Mass Times",
       "sections": [
@@ -157,134 +285,6 @@
       "is_mass": true
     },
     {
-      "name": "Christmas Mass Times",
-      "is_mass": true,
-      "sections": [
-        {
-          "id": "704c8927-14a5-4dcf-bc34-8bfe7f126514",
-          "name": "Thursday, December 24 (Christmas Eve)",
-          "days": [
-            {
-              "id": "47e8c1b5-2662-4144-9fb5-6fc191872513",
-              "day": "Vigil Mass",
-              "times": [
-                {
-                  "id": "fb1d260c-9729-4495-bde8-f925096e3bf7",
-                  "time": "4:00 PM",
-                  "notes": []
-                },
-                {
-                  "id": "ccc941c9-a46d-4c8a-8ecc-6b604649df70",
-                  "notes": [
-                    {
-                      "id": "80da22d3-7324-40c7-8250-4624739d87dd",
-                      "note": "Blessing of Nativity Scene; Children's Choir"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "6a5eb6fc-122a-4136-bad7-7c09b87174c8",
-              "day": "Vigil Mass",
-              "times": [
-                {
-                  "id": "19241ddf-9e09-4336-acac-0d6aa327e770",
-                  "time": "6:30 PM"
-                },
-                {
-                  "id": "6f33adc6-6650-42cf-8d13-4892f99c1e58",
-                  "notes": [
-                    {
-                      "id": "2732af86-0465-4503-9530-2d9a67bc148c",
-                      "note": "Christmas Carol Sing-A-Long starts at 6:00 PM; Adult Choir"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "0364fe30-455e-4ce1-8ca1-f83c14a4b53e",
-          "name": "Friday, December 25 (Christmas Day)",
-          "days": [
-            {
-              "id": "3511947b-81fa-4b59-b819-8f99943235e9",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "f143c773-3c28-4c29-b359-4068b92b57da",
-                  "time": "12:00 AM",
-                  "mass_orientation": "ad_orientem"
-                },
-                {
-                  "id": "2f2ef60e-8d25-4473-8a13-c42b752f5227",
-                  "notes": [
-                    {
-                      "id": "cd7b5050-5bb2-4f06-8f13-f056032b0f94",
-                      "note": "Mass by candlelight"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "63683fb3-bc90-4681-8203-dfd6538dab3f",
-              "day": "Mass",
-              "times": [
-                {
-                  "id": "993efafe-54e9-40d4-8f4a-2cf1deb1a8ff",
-                  "time": "9:00 AM"
-                },
-                {
-                  "id": "4338e49f-d5d7-4eb3-836c-d1fd4f4fab46",
-                  "notes": [
-                    {
-                      "id": "10eca979-2223-4794-98a8-146ea10c2a1f",
-                      "note": "Christmas Brunch in Parish Social Hall after Mass"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "e909cbab-f4a3-44b9-9c09-fdbe9a8a56c8",
-          "name": "Solemnity of Mary, Mother of God - Holy Day of Obligation",
-          "days": [
-            {
-              "id": "f2826cfa-7fa3-4b44-8de5-2923ed18e93e",
-              "day": "Thursday, Dec. 31st - Vigil Mass",
-              "times": [
-                {
-                  "id": "cb648b1e-1b9e-4d85-9af9-f0e3f2a15d45",
-                  "time": "5:00 PM"
-                }
-              ]
-            },
-            {
-              "id": "ce378d42-8861-4911-b706-aaa904501dd8",
-              "day": "Friday, Jan. 1st - Mass",
-              "times": [
-                {
-                  "id": "b332d4a1-9a3c-4f9b-8195-3bf3a1a91b67",
-                  "time": "7:30 AM"
-                },
-                {
-                  "id": "dd464f99-9c6e-463b-9157-262a7295bdee",
-                  "time": "10:00 AM",
-                  "mass_orientation": "ad_orientem"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "id": "191c3d06-36e2-48fe-a1e0-bc318251cee5"
-    },
-    {
       "name": "Parish Office Hours",
       "sections": [
         {
@@ -297,10 +297,14 @@
                   "time": "9:00 AM",
                   "end_time": "4:00 PM",
                   "id": "8095da27-90eb-4eb0-b700-4cc1d53af02f",
+                  "notes": []
+                },
+                {
+                  "id": "a2d3e7c4-c41d-41dc-9cf9-cd3b24dcb739",
                   "notes": [
                     {
-                      "id": "8360144c-9e0a-4350-a3b5-480d73838add",
-                      "note": ""
+                      "id": "a2c53fba-f87b-41b9-a6de-6303cb9aed26",
+                      "note": "Parish Office Closed Dec. 24-25, 2026"
                     }
                   ]
                 },
